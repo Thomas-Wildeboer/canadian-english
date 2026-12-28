@@ -11,7 +11,7 @@ Canadian English is its own standard. It shares some conventions with British En
 ## Workflow
 
 1. **Write or edit** with the quick rules. Open a reference file when the text goes beyond them.
-2. **Check.** For a file or a long draft, run `python scripts/check_canadian.py FILE`. Review each hit in context, because the script cannot recognize names or titles.
+2. **Check.** Read the result once more for spelling alone. For a long document or a conversion, search it for the forms listed under "Converting a document" in `references/spelling.md`. Review each match in context, because names, titles and quotations may be correct as written.
 3. **Deliver without commentary.** Mention spelling only if the user asked about it or a choice needs their decision.
 
 ## Choosing between variants

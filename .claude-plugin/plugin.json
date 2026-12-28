@@ -1,7 +1,7 @@
 {
   "name": "canadian-english",
   "displayName": "Canadian English",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Helps Claude write and edit in Canadian English, with spelling, vocabulary, dates, units and institutional terms.",
   "author": { "name": "Thomas Wildeboer" },
   "license": "CC-BY-SA-4.0",

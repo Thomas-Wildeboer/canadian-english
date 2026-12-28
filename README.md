@@ -31,18 +31,6 @@ Claude loads the skill when it looks relevant. You can also just ask:
 - "Check this draft for British or American spellings."
 - "Is it licence or license here?"
 
-## The spelling checker
-
-The skill comes with a script that flags likely British and American spellings. You can run it without Claude.
-
-```bash
-python3 skills/canadian-english/scripts/check_canadian.py draft.md
-```
-
-It works on plain text, Markdown, LaTeX and HTML, and it skips code, URLs, markup and anything in quotation marks. The script reads the files you name and prints a report. It never edits them, uses the network or collects data.
-
-It can't tell when a word is part of a name or title, so check each result before you change anything.
-
 ## Limits
 
 Canadian usage varies by region and publication. Where several spellings are accepted, the skill picks one and sticks with it.
