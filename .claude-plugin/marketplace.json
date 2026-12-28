@@ -1,0 +1,12 @@
+{
+  "name": "canadian-english-marketplace",
+  "description": "Canadian English writing and editing for Claude",
+  "owner": { "name": "Thomas Wildeboer" },
+  "plugins": [
+    {
+      "name": "canadian-english",
+      "source": "./",
+      "description": "Write and edit in Canadian English"
+    }
+  ]
+}
