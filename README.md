@@ -10,19 +10,6 @@ If you write "colour" to Claude, it often assumes you're British and starts givi
 
 Most of it is spelling, including the exceptions and the variants Canadians accept. It also has a vocabulary list with US and UK equivalents and notes on which region uses what. A third reference covers grammar, dates, units, and the terms used in Canadian schools, politics and law.
 
-## Install
-
-### Claude app
-
-Download `canadian-english.skill` from this repository's Releases page. On the Plugins page in Claude, choose Add, then Upload plugin.
-
-### Claude Code
-
-```bash
-claude plugin marketplace add Thomas-Wildeboer/canadian-english
-claude plugin install canadian-english@canadian-english-marketplace
-```
-
 ## Use
 
 Claude loads the skill when it looks relevant. You can also just ask:

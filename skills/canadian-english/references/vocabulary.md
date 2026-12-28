@@ -25,7 +25,7 @@ Drawn from Wikipedia unless marked [E] (editorial). A blank region means general
 | chesterfield | any couch | couch | sofa | dated, "couch" is now usual |
 | housecoat, dressing gown | | bathrobe | dressing gown | |
 | ABM, bank machine | | ATM | cash machine | ATM also understood |
-| loonie, toonie | $1 and $2 coins | | | standard, not slang |
+| loonie, toonie | one-dollar and two-dollar coins | | | standard, not slang |
 | vacation | a trip away | vacation | holiday | "holiday" also covers time off |
 | dep (dépanneur) | convenience store | | corner shop | Quebec |
 | guichet | bank machine | ATM | cash machine | Quebec |
